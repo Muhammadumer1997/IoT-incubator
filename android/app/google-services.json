@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "432501908018",
+    "firebase_url": "https://incubator-2a7c5-default-rtdb.firebaseio.com",
+    "project_id": "incubator-2a7c5",
+    "storage_bucket": "incubator-2a7c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:432501908018:android:6ce75037e36b50def9522b",
+        "android_client_info": {
+          "package_name": "com.example.incubator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1z1G_OxZYBMwlfS2s9uFmiRAIzQkKIkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
